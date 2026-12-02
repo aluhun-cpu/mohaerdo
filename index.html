@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mosskin Tales Social – Terms and Privacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, plain, trustworthy legal text from a small storybook studio
+   IDEA: the inside cover of a picture book — a night-forest band, then a quiet printed page
+   PICTURE: a night forest band with moon, mossy hills and a tiny rock-and-mushroom silhouette
+   COLOUR and TYPE: night blue + moss + cream paper; Fraunces titles, Nunito text
+   LAYOUT: full-width scene band, sticky section links, one 68ch reading column */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ea,#121a2b);--paper:light-dark(#fffdf7,#1a2438);--ink:light-dark(#2d2416,#f3e8d2);--muted:light-dark(#6b5d47,#bdb39b);--line:light-dark(#e3d7bd,#2f3b56);--moss:light-dark(#4f6a2b,#b5cc7e);--night:#1f2b45;--cream:#f8dcae}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Nunito",system-ui,sans-serif;overflow-x:clip}
+.hero{background:var(--night);color:var(--cream);position:relative;overflow:hidden}
+.hero svg{display:block;width:100%;height:clamp(150px,22vw,230px)}
+.hero .t{position:absolute;left:max(5vw,16px);top:clamp(22px,4vw,48px);right:16px}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,5vw,48px)}
+.hero p{margin:8px 0 0;color:#d9cfb8;font-size:16px;max-width:52ch}
+nav{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line);display:flex;gap:6px;padding:8px max(5vw,16px);overflow-x:auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--line);outline:none}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px) 64px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,40px);margin-bottom:28px}
+h2{font-size:32px;margin-bottom:6px}
+h3{font-size:20px;margin:26px 0 6px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 18px}
+p,li{max-width:68ch}
+ul{padding-left:22px}
+a{color:var(--moss)}
+.hu{border-top:1px dashed var(--line);margin-top:26px;padding-top:16px;color:var(--muted);font-size:15px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:0 16px 40px}
+@media (prefers-reduced-motion:no-preference){.tw{animation:tw 4s ease-in-out infinite alternate}@keyframes tw{to{opacity:.25}}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg viewBox="0 0 1200 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="moon" cx=".4" cy=".4"><stop offset="0" stop-color="#fff3d6"/><stop offset="1" stop-color="#f1cf90"/></radialGradient>
+      <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d5a34"/><stop offset="1" stop-color="#22351f"/></linearGradient>
+      <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c4429"/><stop offset="1" stop-color="#16241a"/></linearGradient>
+    </defs>
+    <circle cx="1030" cy="62" r="38" fill="url(#moon)"/>
+    <circle cx="1030" cy="62" r="60" fill="#f8dcae" opacity=".08"/>
+    <g fill="#fff"><circle class="tw" cx="640" cy="40" r="1.6"/><circle cx="760" cy="90" r="1.2"/><circle class="tw" cx="880" cy="30" r="1.4"/><circle cx="1140" cy="120" r="1.2"/><circle class="tw" cx="560" cy="110" r="1.1"/></g>
+    <path d="M0 170 C150 120 300 150 450 135 S760 100 900 140 1100 120 1200 135 V230 H0Z" fill="url(#h1)"/>
+    <path d="M0 200 C200 170 380 195 560 180 S900 165 1200 190 V230 H0Z" fill="url(#h2)"/>
+    <g transform="translate(980 150)">
+      <ellipse cx="0" cy="48" rx="46" ry="7" fill="#0e1712" opacity=".6"/>
+      <path d="M-40 46 C-44 10 -22 -12 4 -12 C30 -12 44 12 40 46Z" fill="#8a8274"/>
+      <path d="M-38 6 C-26 -14 20 -18 38 2 C24 -4 -20 -6 -38 6Z" fill="#6f8f3a"/>
+      <circle cx="-10" cy="18" r="3" fill="#2d2416"/><circle cx="12" cy="18" r="3" fill="#2d2416"/>
+      <path d="M-8 30 Q2 36 12 30" stroke="#2d2416" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <g transform="translate(62 18)"><rect x="-6" y="6" width="12" height="22" rx="5" fill="#f3e4c6"/><path d="M-20 10 C-18 -8 18 -8 20 10Z" fill="#c8562b"/><circle cx="-6" cy="0" r="2.4" fill="#f8dcae"/><circle cx="7" cy="2" r="2" fill="#f8dcae"/></g>
+    </g>
+  </svg>
+  <div class="t">
+    <h1>Mosskin Tales Social</h1>
+    <p>Terms of Service and Privacy Policy for the desktop publishing tool of <i>The Mosskin Tales</i> (A Mohaerdő meséi).</p>
+  </div>
+</header>
+
+<nav aria-label="Sections"><a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a><a href="#contact">Contact</a></nav>
+
+<main>
+<section id="terms">
+  <h2>Terms of Service</h2>
+  <p class="meta">Effective date: 2 December 2026</p>
+  <p>Mosskin Tales Social (“the App”) is a desktop application made and operated by Krisztián Dén-Kovács, the creator of the animated story series <i>The Mosskin Tales</i> (in Hungarian: <i>A Mohaerdő meséi</i>). The App is used only by its creator to prepare, schedule and publish the series’ own videos, images and texts to the series’ own accounts on TikTok, YouTube, Facebook and Instagram.</p>
+  <h3>Who may use the App</h3>
+  <p>The App is not offered to the public. It runs on the creator’s own computer and connects only to accounts that the creator owns or manages. No one else can sign up for or log in to the App.</p>
+  <h3>Content</h3>
+  <p>All content published through the App is original content of <i>The Mosskin Tales</i>, owned by the creator. Every post is reviewed and approved by the creator before it is published; nothing is posted automatically without that approval. Content must follow the terms and community guidelines of each platform (including the TikTok Terms of Service and Community Guidelines, the YouTube Terms of Service, and the Meta Terms and Platform Terms).</p>
+  <h3>Platform services</h3>
+  <p>The App uses official platform APIs (TikTok Login Kit and Content Posting API, YouTube Data API, Meta Graph API). Use of those services is also governed by the platforms’ own terms. By using YouTube features of the App you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+  <h3>No warranty</h3>
+  <p>The App is provided “as is”, without warranties of any kind. The creator is not liable for any outage or change of a third-party platform that affects publishing.</p>
+  <h3>Changes</h3>
+  <p>These terms may be updated; the effective date above will change when they are.</p>
+  <p class="hu">Magyarul röviden: a Mosskin Tales Social Dén-Kovács Krisztián saját asztali programja, amellyel kizárólag A Mohaerdő meséi saját tartalmait teszi közzé a sorozat saját fiókjain. Más nem használja, minden bejegyzést közzététel előtt ő hagy jóvá.</p>
+</section>
+
+<section id="privacy">
+  <h2>Privacy Policy</h2>
+  <p class="meta">Effective date: 2 December 2026</p>
+  <p>The App is a local desktop application. It has no servers, no user accounts and no analytics. It does not sell, rent or share data with anyone.</p>
+  <h3>What data the App accesses</h3>
+  <ul>
+    <li><b>TikTok:</b> the connected account’s basic profile (open ID, display name, avatar, username), public profile statistics (followers, likes, video count) and the permission to upload and publish the creator’s own videos.</li>
+    <li><b>YouTube:</b> the connected channel’s ID, title and public statistics; permission to upload the creator’s own videos, set their thumbnails, add them to the channel’s playlists, and read and reply to comments on the channel.</li>
+    <li><b>Facebook and Instagram:</b> the managed Page and linked Instagram professional account’s name and ID, the ability to publish posts, read and reply to comments and messages sent to that Page or account, and basic Page insights.</li>
+    <li>Comments and messages that viewers send to these accounts are downloaded only so that the creator can read and answer them in one place.</li>
+  </ul>
+  <h3>Where data is stored</h3>
+  <p>All data stays on the creator’s own computer. Access tokens and app secrets are stored encrypted with the operating system’s protection (Windows DPAPI). Posts, received comments and statistics snapshots are stored in a local file. Nothing is uploaded anywhere except the content the creator chooses to publish, which is sent directly to the platform it is published on.</p>
+  <h3>AI writing suggestions</h3>
+  <p>When the creator asks for a text suggestion, the post brief, or the text of a comment being answered, is sent to Anthropic’s Claude API to draft a suggestion. The creator decides what, if anything, is used. No account credentials are sent.</p>
+  <h3>Children</h3>
+  <p>The series is made for families, and its posts are addressed to parents. The App does not collect personal data about children and does not target them. YouTube videos of the series are marked “made for kids”.</p>
+  <h3>Retention and deletion</h3>
+  <p>Data is kept only as long as it is needed on the creator’s computer. Disconnecting an account in the App deletes its stored tokens. Access can also be revoked at any time in the platform’s own settings: TikTok (Settings › Security › Manage app permissions), Google (<a href="https://myaccount.google.com/permissions">Google Account permissions</a>) and Facebook (Settings › Business integrations). Uninstalling the App and removing its data folder deletes everything. If you sent a comment or message to the series’ accounts and want it removed from the creator’s copy, use the contact below.</p>
+  <h3>Google</h3>
+  <p>The App uses YouTube API Services. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p class="hu">Magyarul röviden: a program minden adatot csak a készítő gépén tárol, a hozzáféréseket titkosítva. Semmit nem ad tovább, nem követ senkit, gyerekekről adatot nem gyűjt. A hozzáférés bármikor visszavonható a programban vagy a platform saját beállításaiban.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Krisztián Dén-Kovács, Budapest, Hungary — creator of <i>The Mosskin Tales</i>.<br>
+  <a href="https://www.linkedin.com/in/den-kovacs-krisztian/">linkedin.com/in/den-kovacs-krisztian</a></p>
+</section>
+</main>
+<footer>© 2026 Krisztián Dén-Kovács · The Mosskin Tales</footer>
+</body>
+</html>
